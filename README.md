@@ -1,6 +1,6 @@
 # EX. NO. 10: CONTENT CREATION USING PROMPT PATTERNS
 
-**Reg. No.:** `[Enter Registration Number]`
+**Reg. No.:** 212224060143
 
 # AIM
 
